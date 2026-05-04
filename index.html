@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Configurações básicas do documento e título -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leonardo Lucio - Atividade Prática</title>
+    
+    <!-- Link para o arquivo de estilos CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Menu de navegação fixo no topo -->
+<nav class="menu">
+    <div class="nome-logo">Leonardo L.</div>
+    <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#formacao">Formação</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#contato">Contato</a></li>
+    </ul>
+</nav>
+
+<main>
+    <!-- apresentação e objetivos de carreira -->
+    <section id="sobre" class="sessao-apresentacao">
+        <h1>Leonardo Lucio</h1>
+        <p>
+            Meu nome é Leonardo Lucio, tenho 18 anos. Estou cursando bacharelado em Ciências da Computação pela Uninter de forma remota. 
+            Atualmente trabalho como assistente de TI em infraestrutura em uma empresa de fundição de aços.
+        </p>
+        <p>
+            No momento estou aprendendo a desenvolver sites, utilizando as linguagens HTML, CSS e JavaScript, mas o que eu mais gosto de aprender é a linguagem Python. 
+            Mais para frente na minha carreira, eu planejo trabalhar remotamente com Inteligência Artificial, pois quero viajar o mundo e conhecer vários países que tenho interesse.
+        </p>
+        <p>
+            Gosto muito de tecnologia e de jogar videogame nas horas vagas.
+        </p>
+    </section>
+
+    <!-- formação acadêmica e competências -->
+    <section id="formacao" class="sessao-cinza">
+        <h2>Minha Formação</h2>
+        <div class="lista-cards">
+            <!-- Educação -->
+            <div class="item-card">
+                <h3>Educação</h3>
+                <p>Ensino médio completo</p>
+                <p>Cursando Ciências da Computação</p>
+                <p>Curso de fundamentos em Python</p>
+            </div>
+            <!-- Idiomas -->
+            <div class="item-card">
+                <h3>Idiomas</h3>
+                <p>Português (Brasil) - Nativo</p>
+                <p>Inglês nível básico</p>
+            </div>
+            <!-- Conhecimentos Técnicos -->
+            <div class="item-card">
+                <h3>Conhecimentos</h3>
+                <p>Básico de Python, HTML, CSS e JavaScript</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Portfólio -->
+    <section id="portfolio">
+        <h2>Meus Projetos</h2>
+        <div class="projetos">
+            <div class="projeto-caixa">
+                <strong>Projeto em Python</strong>
+                <p>Exercícios de lógica de programação feitos em aula.</p>
+            </div>
+            <div class="projeto-caixa">
+                <strong>Página Web Pessoal</strong>
+                <p>Este site que estou desenvolvendo para a atividade prática.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Contato -->
+    <section id="contato" class="sessao-cinza">
+        <h2>Contato</h2>
+
+        <!--informações de contato-->
+        <div class="lista-cards">
+            <div class="item-card">
+                <h3>WhatsApp</h3>
+                <p>(47) 99630-8676</p>
+            </div>
+            <div class="item-card">
+                <h3>E-mail</h3>
+                <p>leolucios11@gmail.com</p>
+            </div>
+            <div class="item-card">
+                <h3>Localização</h3>
+                <p>Luiz Alves (SC) / Brasil</p>
+            </div>
+        </div>
+
+        <!-- Formulário de contato para o javascript -->
+        <div style="margin-top: 40px;">
+            <p>Ou envie uma mensagem diretamente por aqui:</p>
+            <form id="formContato">
+                <input type="text" id="nome" placeholder="Seu nome" required>
+                <input type="email" id="email" placeholder="Seu e-mail" required>
+                <textarea id="mensagem" rows="4" placeholder="Sua mensagem" required></textarea>
+                <button type="submit" id="btnEnviar">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+</main>
+
+<!-- Rodapé com identificação-->
+<footer>
+    <p>Trabalho de Desenvolvimento Web - Leonardo Lucio - RU: 5256852 - 2026</p>
+</footer>
+
+<!-- Link para o arquivo do JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
